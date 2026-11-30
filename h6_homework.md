@@ -28,8 +28,6 @@ Cybermeter is made up of 11 domains, which contain 52 objectives in total, and e
 - The workbook calculates the objective and domain levels automatically and draws the summary graphs.
 
 ## a) Make-belief analysis
-
-## a) Make-belief analysis
  
 Two practices from ACCESS-1 (identity creation and management):
  
@@ -82,3 +80,11 @@ Two practices from ACCESS-1 (identity creation and management):
 Compared to these, Kybermittari's strengths are that it is free, in Finnish and made for Finnish organisations.
 
 ### References
+
+- Traficom: Cybermeter, National framework for the assessment of cybersecurity capabilities, User guide, version 1.0. https://terokarvinen.com/kybermittari/files/Kybermittari_Cybermeter_User_Guide_V1.pdf
+- Traficom: Kybermittarin arviointityökalu v2.1. https://terokarvinen.com/kybermittari/files/Kybermittarin%20arviointity%C3%B6kalu_v2.1_20230829.xlsx
+- Karvinen, T.: Kybermittari - Traficom security maturity spreadsheet. https://terokarvinen.com/kybermittari/
+- Traficom: Kybermittari - Cybermeter. https://kyberturvallisuuskeskus.fi/en/our-services/situation-awareness-and-network-management/kybermittari
+- Center for Internet Security: Guide to Implementation Groups (IG), CIS Critical Security Controls v8.1. https://www.cisecurity.org/insights/white-papers/guide-implementation-groups-ig-cis-critical-security-controls-v8-1
+- Center for Internet Security: CIS Critical Security Controls Implementation Groups. https://www.cisecurity.org/controls/implementation-groups
+- NIST: The NIST Cybersecurity Framework (CSF) 2.0, NIST CSWP 29. https://doi.org/10.6028/NIST.CSWP.29
