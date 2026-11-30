@@ -29,10 +29,11 @@ Cybermeter is made up of 11 domains, which contain 52 objectives in total, and e
 
 ## a) Make-belief analysis
  
-Two practices from ACCESS-1 (identity creation and management):
+Two practices from ACCESS-1 (Establish and Maintain Identities):
  
 - **1c (level 1):** Identities are deprovisioned, at least in an ad hoc manner, when no longer required.
 - **1f (level 2):** Identities are deprovisioned within organization-defined time thresholds when no longer required.
+
 **People:** Mira (security specialist), Jari (HR manager), Riikka (CFO).
  
 **Mira:** 1c. Do we remove accounts when people leave?
@@ -71,11 +72,11 @@ Two practices from ACCESS-1 (identity creation and management):
 
 **CIS Controls v8.1** is a prioritised list of 18 controls and 153 safeguards. Implementation Group 1 (56 safeguards) is the basic minimum for every organisation.
 - Benefits: concrete and technical, easy to turn into tasks, clear starting point for small organisations.
-- Downsides: focuses on technology more than management and processes, English only.
+- Downsides: focuses on technology more than management and processes and is not made for Finnish organisations.
 
 **NIST Cybersecurity Framework 2.0** groups security into six functions: Govern, Identify, Protect, Detect, Respond and Recover. Organisations describe their current and target state with Profiles.
 - Benefits: internationally known and understandable for management. Kybermittari is partly based on it.
-- Downsides: says *what* to achieve but not *how*, and has no ready spreadsheet that calculates maturity levels.
+- Downsides: says *what* to achieve but not *how* and does not calculate maturity levels the way Kybermittari does.
 
 Compared to these, Kybermittari's strengths are that it is free, in Finnish and made for Finnish organisations.
 
