@@ -14,7 +14,7 @@ The assessment is a five-step cycle:
 
 ### 3 Cybermeter maturity model (p. 11-14)
 
-Cybermeter is made up of 11 domains, which contain 52 objectives in total, and each objective is assessed through a set of practices. Each practice is rated as not, partly, mostly or completely implemented, and only the last two count as implemented. The maturity level runs from 0 to 3, where level 1 means basic but ad hoc activity, level 2 means documented processes with defined roles and resources, and level 3 means activity steered by policy and continuously improved. An objective reaches a level when all practices of the lower levels and more than half of that level's practices are implemented, and the domain level is the level of its weakest objective. The model is a lighter version of the US C2M2 model, and the target level should be set based on the organisation's own risks and business goals rather than aiming for level 3 everywhere.
+Cybermeter is made up of 11 domains, which contain 52 objectives in total, and each objective is assessed through a set of practices. Each practice is rated as not, partly, mostly or completely implemented, and only the last two count as implemented. The maturity level runs from 0 to 3, where level 1 means basic but ad hoc activity, level 2 means documented processes with defined roles and resources, and level 3 means activity steered by policy and continuously improved. An objective reaches level 1 when all of its level 1 practices are implemented. Levels 2 and 3 additionally require all practices of the lower levels and more than half of that level's own practices. The domain level is the level of its weakest objective. The model is a lighter version of the US C2M2 model, and the target level should be set based on the organisation's own risks and business goals rather than aiming for level 3 everywhere.
 
 ### The Cybermeter maturity report (p. 23)
 
@@ -29,11 +29,56 @@ Cybermeter is made up of 11 domains, which contain 52 objectives in total, and e
 
 ## a) Make-belief analysis
 
+## a) Make-belief analysis
+ 
+Two practices from ACCESS-1 (identity creation and management):
+ 
+- **1c (level 1):** Identities are deprovisioned, at least in an ad hoc manner, when no longer required.
+- **1f (level 2):** Identities are deprovisioned within organization-defined time thresholds when no longer required.
+**People:** Mira (security specialist), Jari (HR manager), Riikka (CFO).
+ 
+**Mira:** 1c. Do we remove accounts when people leave?
+ 
+**Jari:** Yes, HR sends a ticket to IT.
+ 
+**Riikka:** Usually. We still paid licences for a few people who had left.
+ 
+**Mira:** Then *Mostly implemented*. 1f asks if there is a defined time limit. Is there?
+ 
+**Jari:** No, nothing written.
+ 
+**Mira:** Then *Partially implemented*. We should agree that access is removed on the last working day.
+ 
+**Result:** 1c Mostly implemented, 1f Partially implemented.
+
+<img width="1507" height="495" alt="image" src="https://github.com/user-attachments/assets/b52b0013-66d7-4717-a8cb-83b568338003" />
+
 
 ## b) Sucks or succeeds
 
+**Useless if:**
+- One person fills in the sheet alone, so nobody discusses anything.
+- Only IT people take part and miss problems in HR, finance or operations.
+- Answers are guesses without comments or evidence.
+- The results are shown once and no development plan follows.
+- The target is level 3 everywhere, which is too much to fix at once.
+
+**Useful if:**
+- People from different departments discuss together. In my story, HR and finance found the gap, not IT.
+- Management gets a simple, common view of where the organisation stands.
+- Targets are set based on real risks and gaps get owners and deadlines.
+- The assessment is repeated later to see if things actually improved.
 
 ## c) Competition
 
+**CIS Controls v8.1** is a prioritised list of 18 controls and 153 safeguards. Implementation Group 1 (56 safeguards) is the basic minimum for every organisation.
+- Benefits: concrete and technical, easy to turn into tasks, clear starting point for small organisations.
+- Downsides: focuses on technology more than management and processes, English only.
+
+**NIST Cybersecurity Framework 2.0** groups security into six functions: Govern, Identify, Protect, Detect, Respond and Recover. Organisations describe their current and target state with Profiles.
+- Benefits: internationally known and understandable for management. Kybermittari is partly based on it.
+- Downsides: says *what* to achieve but not *how*, and has no ready spreadsheet that calculates maturity levels.
+
+Compared to these, Kybermittari's strengths are that it is free, in Finnish and made for Finnish organisations.
 
 ### References
