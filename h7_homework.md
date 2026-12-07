@@ -71,4 +71,15 @@ After the course, the student...
 - **Break it, fix it, prove it:** I learn best when I first see an attack work and then make it stop working.
 - **Bug bounty hunter as a visitor:** they live between attacking and responsible reporting, which is the mindset this course tries to build.
 
+### References
+
+- Karvinen, T. 2026: Cyber Security - 2026 late autumn. https://terokarvinen.com/cyber-security/
+- OWASP Foundation: OWASP Top Ten. https://owasp.org/www-project-top-ten/
+- OWASP Foundation: OWASP Application Security Verification Standard (ASVS). https://owasp.org/www-project-application-security-verification-standard/
+- Shostack, A. 2014: Threat Modeling: Designing for Security. Wiley.
+- MITRE: MITRE ATT&CK. https://attack.mitre.org/
+- FIRST: Common Vulnerability Scoring System (CVSS). https://www.first.org/cvss/
+- Traficom: National Cyber Security Centre Finland. https://kyberturvallisuuskeskus.fi/en/
+- Disobey: Disobey, the Nordic security event. https://disobey.fi/
+
 **AI assistance disclosure:** Claude assisted with brainstormingthis report. The course concept and key choices are my own.
