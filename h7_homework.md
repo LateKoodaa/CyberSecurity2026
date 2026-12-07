@@ -70,3 +70,5 @@ After the course, the student...
 - **Booking service with a webshop:** everyone understands what it should do, and it contains what attackers care about: money, personal data and availability.
 - **Break it, fix it, prove it:** I learn best when I first see an attack work and then make it stop working.
 - **Bug bounty hunter as a visitor:** they live between attacking and responsible reporting, which is the mindset this course tries to build.
+
+**AI assistance disclosure:** Claude assisted with brainstormingthis report. The course concept and key choices are my own.
